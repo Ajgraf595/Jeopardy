@@ -1,0 +1,78 @@
+body {
+  font-family: "Nunito", Arial, sans-serif;
+  background-color: #fff6fb;
+  color: #333;
+  margin: 20px;
+}
+
+.app-title {
+  text-align: center;
+  font-weight: 700;
+  color: #ff62a0;
+  margin-bottom: 10px;
+}
+
+.controls {
+  text-align: center;
+  margin: 15px 0;
+}
+
+.start-btn {
+  background-color: #9adcfb;
+  color: #222;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.start-btn:hover {
+  background-color: #7ed2f9;
+}
+
+#spinner {
+  color: #a94eb6;
+  font-weight: 600;
+}
+
+#jeopardy {
+  margin: 0 auto;
+  border-collapse: collapse;
+  border: 3px solid #ffffff;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+#jeopardy th,
+#jeopardy td {
+  border: 2px solid #ffffff;
+  text-align: center;
+  padding: 16px 10px;
+  min-width: 130px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+#jeopardy th {
+  background-color: #ff62a0;
+}
+
+#jeopardy td {
+  background-color: #9adcfb;
+  cursor: pointer;
+}
+
+#jeopardy td:hover {
+  background-color: #b7e8ff;
+}
+
+#jeopardy td[style*="#8d2ab5"] {
+  background-color: #d19cff !important;
+  color: #fff;
+}
+
+#jeopardy td[style*="#28a200"] {
+  background-color: #b8f5c5 !important;
+  color: #063b00;
+}
